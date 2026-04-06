@@ -1,0 +1,32 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="44" fill="#EDF5F5"/>
+  <path d="M0 665C177 594 319 571 491 597C633 619 770 696 918 689C1022 684 1123 632 1200 599V900H0V665Z" fill="#D7E8EA"/>
+  <path d="M121 727C169 636 240 560 335 519C488 452 646 504 719 571C823 667 880 742 1073 727V900H121V727Z" fill="#C4DADF"/>
+  <rect x="235" y="237" width="514" height="320" rx="24" fill="#FFFFFF"/>
+  <rect x="282" y="279" width="167" height="118" rx="14" fill="#DCEBED"/>
+  <rect x="481" y="279" width="167" height="118" rx="14" fill="#DCEBED"/>
+  <rect x="453" y="419" width="80" height="138" rx="18" fill="#2F6F82"/>
+  <rect x="569" y="419" width="80" height="138" rx="18" fill="#2F6F82"/>
+  <rect x="521" y="332" width="58" height="143" rx="14" fill="#E9F0F2"/>
+  <path d="M558 325V407" stroke="#2F6F82" stroke-width="18" stroke-linecap="round"/>
+  <path d="M515 367H601" stroke="#2F6F82" stroke-width="18" stroke-linecap="round"/>
+  <path d="M760 487C760 410.232 822.232 348 899 348H909C985.768 348 1048 410.232 1048 487V558H760V487Z" fill="#FFFFFF"/>
+  <circle cx="829" cy="478" r="24" fill="#14313F"/>
+  <circle cx="978" cy="478" r="24" fill="#14313F"/>
+  <path d="M893 496L868 531H918L893 496Z" fill="#D28F62"/>
+  <path d="M881 561C894 574 915 574 927 561" stroke="#14313F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M787 379L822 336L848 389" fill="#FFFFFF"/>
+  <path d="M969 389L997 336L1028 379" fill="#FFFFFF"/>
+  <path d="M787 379L822 336L848 389" stroke="#14313F" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M969 389L997 336L1028 379" stroke="#14313F" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M132 628C132 544.052 200.052 476 284 476C367.948 476 436 544.052 436 628V709H132V628Z" fill="#FFFFFF"/>
+  <circle cx="223" cy="610" r="20" fill="#14313F"/>
+  <circle cx="345" cy="610" r="20" fill="#14313F"/>
+  <path d="M283 622L258 652H308L283 622Z" fill="#D28F62"/>
+  <path d="M254 691C271 709 296 709 312 691" stroke="#14313F" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="181" cy="552" r="31" fill="#FFFFFF" stroke="#14313F" stroke-width="12"/>
+  <circle cx="387" cy="552" r="31" fill="#FFFFFF" stroke="#14313F" stroke-width="12"/>
+  <circle cx="1030" cy="171" r="56" fill="#F7E2D5"/>
+  <circle cx="183" cy="152" r="34" fill="#D7E8EA"/>
+  <circle cx="241" cy="129" r="26" fill="#D7E8EA"/>
+</svg>
